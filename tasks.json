@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "Ana", "age": 22, "active": true },
+  { "id": 2, "name": "Ion", "age": 17, "active": false },
+  { "id": 3, "name": "Mihai", "age": 30, "active": true },
+  { "id": 4, "name": "Maria", "age": 25, "active": false },
+  { "id": 5, "name": "Alex", "age": "28", "active": true },
+  { "id": 6, "name": "Daria", "age": -5, "active": true },
+  { "id": 7, "name": "", "age": 35, "active": false }
+]
